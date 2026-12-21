@@ -1,0 +1,13 @@
+*.cpp
+*.exe
+.venv/
+#ignore everything
+*
+#but keep chatbot.py
+!chatbot.py 
+!.gitignore
+!app.py
+!templates/
+!templates/index.html
+!requirements.txt
+.env 
